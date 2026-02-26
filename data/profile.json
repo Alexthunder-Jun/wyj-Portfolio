@@ -1,0 +1,17 @@
+{
+  "name": "月球大叔",
+  "title": "AI 创作者, 分享 AI 知识与作品",
+  "avatar": "/images/avatar.jpg",
+  "intro": [
+    "现在在**某公司**做某工作。之前在**公司123**工作过。",
+    "学历:博士硕士本科毕业于**学校123**。",
+    "工作技能:擅长 123，对 AI 相关技术感兴趣。",
+    "分享:在多个平台上分享 123 相关内容。"
+  ],
+  "social": [
+    { "platform": "linkedin", "url": "https://linkedin.com/in/yourprofile", "label": "LinkedIn" },
+    { "platform": "scholar", "url": "https://scholar.google.com/citations?user=xxx", "label": "Google Scholar" },
+    { "platform": "github", "url": "https://github.com/yourprofile", "label": "GitHub" },
+    { "platform": "twitter", "url": "https://x.com/yourprofile", "label": "X" }
+  ]
+}

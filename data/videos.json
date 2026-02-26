@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vllm-walkthrough",
+    "title": "vLLM code walkthrough",
+    "description": "深入解析 vLLM 源代码架构",
+    "thumbnail": "/images/video-vllm.jpg",
+    "url": "https://youtube.com/watch?v=xxx",
+    "platform": "youtube"
+  },
+  {
+    "id": "ai-infra",
+    "title": "What is AI Infra?",
+    "description": "从零单排 AI Sys - 第01话",
+    "thumbnail": "/images/video-infra.jpg",
+    "url": "https://youtube.com/watch?v=yyy",
+    "platform": "youtube"
+  },
+  {
+    "id": "ai-engineer",
+    "title": "How AI Engineer Works",
+    "description": "全栈 AI 工程师 - 从0单排 AI SYS",
+    "thumbnail": "/images/video-engineer.jpg",
+    "url": "https://youtube.com/watch?v=zzz",
+    "platform": "youtube"
+  }
+]

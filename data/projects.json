@@ -1,0 +1,29 @@
+[
+  {
+    "id": "chatbot",
+    "title": "智能对话助手",
+    "description": "基于大语言模型的智能对话系统",
+    "icon": "🤖",
+    "stars": 1200,
+    "link": "https://github.com/yourprofile/chatbot",
+    "tags": ["LLM", "ChatBot", "NLP"]
+  },
+  {
+    "id": "image-gen",
+    "title": "AI 图像生成工具",
+    "description": "基于 Stable Diffusion 的图像生成工具",
+    "icon": "🎨",
+    "stars": 860,
+    "link": "https://github.com/yourprofile/image-gen",
+    "tags": ["Diffusion", "Image", "Generation"]
+  },
+  {
+    "id": "data-platform",
+    "title": "数据分析平台",
+    "description": "面向企业的数据分析和可视化平台",
+    "icon": "📊",
+    "stars": 520,
+    "link": "https://github.com/yourprofile/data-platform",
+    "tags": ["Data", "Analytics", "Visualization"]
+  }
+]
